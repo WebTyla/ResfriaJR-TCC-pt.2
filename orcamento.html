@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solicite seu Orçamento | Resfriar Jr</title>
+  <link rel="stylesheet" href="orcamento.css">
+  <link rel="icon" type="image/png" href="./imgs/Captura_de_tela_2025-11-10_083042-removebg-preview.png">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">
+        <a href="index.html">
+          <img src="https://resfriarjrrefrigeracao.com.br/wp-content/webp-express/webp-images/uploads/2025/01/RESFRIAR_JR_3D_PERFIL-removebg-preview.png.webp" 
+          alt="Logo Resfriar Jr">
+        </a>
+      </div>
+
+      <nav class="nav">
+        <a href="./index.html">Início</a>
+        <a href="./#servicos">Serviços</a>
+        <a href="./sobre.html">Sobre</a>
+        <a href="./#servicos">Serviços</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Peça seu Orçamento</h2>
+    <p>Solicite uma avaliação gratuita e descubra o valor ideal para seu serviço.</p>
+  </section>
+
+  <section class="orcamento-section">
+    <h2>Solicitar Orçamento</h2>
+    <p>Preencha o formulário abaixo e retornaremos rapidamente com uma proposta personalizada.</p>
+
+    <form action="enviar-orcamento.php" method="POST" enctype="multipart/form-data">
+      
+      <div class="orcamentotest">
+        <label for="nome">Nome completo*</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+
+
+        <label for="telefone">Telefone / WhatsApp*</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" required>
+
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+
+        <label for="servico">Tipo de serviço*</label>
+        <select id="servico" name="servico" required>
+          <option value="">Selecione</option>
+          <option>Instalação</option>
+          <option>Manutenção</option>
+          <option>Limpeza</option>
+          <option>Conserto</option>
+        </select>
+
+
+        <label for="equipamento">Equipamento</label>
+        <select id="equipamento" name="equipamento">
+          <option value="">Selecione</option>
+          <option>Split</option>
+          <option>Janela</option>
+          <option>Central</option>
+          <option>Câmara fria</option>
+        </select>
+
+
+
+        <label for="quantidade">Quantidade</label>
+        <input type="number" id="quantidade" name="quantidade" placeholder="Ex: 2">
+
+
+        <div class="anexar">
+        <label for="fotos">Anexar foto (opcional)</label>
+        <input type="file" id="fotos" name="fotos" accept="image/*">
+        </div>
+        <label for="mensagem">Descrição do serviço</label>
+        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Descreva o que você precisa..."></textarea>
+        <br>
+
+              <button type="submit">📩 Enviar Solicitação</button>
+    </form>
+      </div>
+  </div>
+  </section>
+
+  <section class="diferenciais">
+    <h3>Porquê nossos clientes confiam na <strong>Resfriar Jr</strong></h3>
+    
+    <div class="cards">
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3629/3629620.png" alt="">
+        <h4>Atendimento Rápido</h4>
+        <p>Agendamos visitas e orçamentos com agilidade e sem complicações.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png" alt="">
+        <h4>Garantia e Confiança</h4>
+        <p>Serviços realizados com qualidade e garantia de até 90 dias.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3063/3063823.png" alt="">
+        <h4>Profissionais Qualificados</h4>
+        <p>Técnicos certificados e experientes em climatização e refrigeração.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Resfriar Jr | Refrigeração e Climatização</p>
+    <p>📞 (51) 99323-2233 | 📧 resfriarJr@gmail.com</p>
+    <p><a href="https://www.instagram.com/resfriar_jr/#">Instagram</a></p>
+    
+  </footer>
+
+  <a href="https://wa.me/5591999999999?text=Olá,%20quero%20um%20orçamento%20com%20a%20Resfriar%20Jr!"
+     class="whatsapp-bubble" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+</body>
+</html>
